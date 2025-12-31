@@ -1,0 +1,2 @@
+[console_scripts]
+nanopy-oracle = nanopy_oracle.main:cli

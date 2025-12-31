@@ -1,0 +1,13 @@
+aiohttp>=3.8.0
+click>=8.0.0
+rich>=12.0.0
+eth-account>=0.8.0
+eth-utils>=2.0.0
+
+[ai]
+transformers
+torch
+
+[ml]
+scikit-learn
+numpy
